@@ -88,7 +88,7 @@ Helper columns added: `IsFour`, `IsSix`, `IsBowlerWicket` (excludes run-outs, re
 
 ## Tools Used
 
-Power BI Desktop, Power Query, DAX, Microsoft Word (report), screen recording (walkthrough video).
+Power BI Desktop, Power Query, DAX, Microsoft Word (report).
 
 ## Limitations
 
